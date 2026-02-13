@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fresh Fruits & Veggies - 3D Interactive Showcase</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav>
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <h1>Welcome to Fresh Harvest</h1>
+    <p>Explore our vibrant collection of fruits and vegetables in stunning 3D!</p>
+    <button onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">Discover Now</button>
+  </section>
+
+  <!-- Product Showcase -->
+  <section id="products" class="products">
+    <h2>Our Fresh Picks</h2>
+    <div class="grid">
+      <!-- Cube Example -->
+      <div class="cube-container">
+        <div class="cube">
+          <div class="face front"><span>Apple</span></div>
+          <div class="face back"><span>Mango</span></div>
+          <div class="face right"><span>Carrot</span></div>
+          <div class="face left"><span>Tomato</span></div>
+          <div class="face top"><span>Broccoli</span></div>
+          <div class="face bottom"><span>Banana</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact" class="contact">
+    <h2>Get in Touch</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Fresh Harvest | Designed by Arpasini</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
